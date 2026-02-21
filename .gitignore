@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.log
+heart_risk_log.txt
+.DS_Store
+Thumbs.db
